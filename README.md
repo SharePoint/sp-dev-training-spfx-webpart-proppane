@@ -1,47 +1,26 @@
 # Microsoft SharePoint Framework Training Module - Working with the Web Part Property Pane
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> Find the module's resources here instead:
+>
+> - **Code samples:** [mslearn-module-web-part-property-pane](https://github.com/pnp/sp-dev-fx-webparts/tree/main/tutorials/mslearn-module-web-part-property-pane) in the PnP [sp-dev-fx-webparts](https://github.com/pnp/sp-dev-fx-webparts) repository
+> - **Hands-on exercises:** [Microsoft Learn module](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-part-property-pane)
+> - **Slides:** the slide decks remain in this repository
+>
+> See the [version history](#version-history) for details.
+
 This module will introduce you to leveraging the property pane for client-side web parts.
-
-> This module is also published as a Microsoft Learn module: [Enable SharePoint Framework Web Part Configuration with Property Panes](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-part-property-pane)
-
-## Lab - Working with the Web Part Property Pane
-
-The lab for this module is available in multiple units within the associated Microsoft Learn module. Use the following links to jump to the specific unit. Each Microsoft Learn unit represents a different lab exercise & demo in the presentation.
-
-1. [Exercise - Work with the web part property pane](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-part-property-pane/3-exercise-web-part-property-pane)
-
-   In this exercise, you'll manipulate the property pane for a SharePoint Framework client-side web part with controls, groups, and pages.
-
-1. [Exercise - Build custom property pane fields](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-part-property-pane/5-exercise-build-custom-controls)
-
-   In this exercise, you'll extend the property pane by creating your own custom field control.
-
-1. [Exercise - Use the SPFx PnP reusable property pane controls](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-part-property-pane/7-exercise-pnp-controls)
-
-   In this exercise, you'll learn how to use existing third-party controls from the popular PnP SPFx reusable property pane controls project.
-
-## Demos
-
-- [Work with the web part property pane](./Demos/01-proppane)
-- [Build custom property pane fields](./Demos/02-custom-fields)
-- [Use the SPFx PnP reusable property pane controls](./Demos/03-pnp-controls)
 
 ## Watch the Module - Video
 
 This module has been recorded and is available in the SharePoint Development YouTube channel: [SharePoint Framework Training - Developing with the SharePoint Framework: Working with the Web Part Property Pane](https://www.youtube.com/watch?v=4QLY6z3RGug&list=PLR9nK3mnD-OV-RPXQ3Lco845qoEy7VJoc)
 
-## Contributors
-
-| Roles                | Author(s)                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Lab Manuals / Slides | Andrew Connell (Microsoft MVP, [Voitanos](//github.com/voitanos)) [@andrewconnell](//github.com/andrewconnell) |
-| QA                   | Rob Windsor (Microsoft MVP) [@rob-windsor](//github.com/rob-windsor)                                           |
-| Sponsor / Support    | Vesa Juvonen (Microsoft) [@VesaJuvonen](//github.com/VesaJuvonen)                                              |
-
 ## Version history
 
 | Version |        Date        |                      Comments                      |
 | ------- | ------------------ | -------------------------------------------------- |
+| 1.23    | December 9, 2026   | Archived; code samples moved to PnP sp-dev-fx-webparts |
 | 1.22    | May 24, 2026       | FY2026Q4 content refresh; update to SPFx v1.23.0   |
 | 1.21    | December 13, 2024  | FY2025Q2 content refresh; update to SPFx v1.20.0   |
 | 1.20    | June 13, 2024      | FY2024Q4 content refresh; update to SPFx v1.19.0   |
